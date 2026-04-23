@@ -1,0 +1,14 @@
+# Carpetas de reportes (Historial)
+Analisis_Seguridad/
+Resultados_Reparacion/
+
+# Archivos de reporte individuales (por si se generan fuera)
+Reporte_*.txt
+Resultado_*.txt
+
+# Herramientas externas (Sysinternals)
+sigcheck64.exe
+sigcheck.exe
+autorunsc64.exe
+autoruns64.exe
+autorunsc.exe
